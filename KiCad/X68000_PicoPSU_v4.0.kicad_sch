@@ -12,7 +12,7 @@
 		(comment 1 "Based on X68K_Pico_PSU_v3.1 by FluffyRedLobster, mattsoft, cyo-the-vile")
 		(comment 2 "Modified from v3.1: schematic added, board v4.0, QR removed.")
 		(comment 3 "Licence: GPL-3.0")
-		(comment 4 "-12 V: on-board supply (PS1 B1215S-2WR3) or PicoPSU pin 14,  selected by JP1")
+		(comment 4 "-12 V: PS1 and U2, or PicoPSU pin 14 (JP1)")
 	)
 	(lib_symbols
 		(symbol "74xx:74HCT04"
@@ -5498,7 +5498,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm"
+		(property "Footprint" "X68000_PicoPSU:C_Radial_KEMET_C320_L5.08mm_W3.18mm_P2.54mm"
 			(at 81.28 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6531,7 +6531,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "X68000_PicoPSU:C_Radial_KEMET_C322_L5.08mm_W3.18mm_P5.08mm"
 			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8048,7 +8048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.8mm_W2.6mm_P2.50mm"
+		(property "Footprint" "X68000_PicoPSU:C_Radial_KEMET_C320_L5.08mm_W3.18mm_P2.54mm"
 			(at 60.96 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9964,7 +9964,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.8mm_W2.6mm_P2.50mm"
+		(property "Footprint" "X68000_PicoPSU:C_Radial_KEMET_C320_L5.08mm_W3.18mm_P2.54mm"
 			(at 17.78 25.4 0)
 			(hide yes)
 			(show_name no)
