@@ -3635,7 +3635,7 @@
 		)
 		(uuid "e02a2aad-2a33-5fa1-9e11-8188eff3daae")
 	)
-	(text "-12 V for TB2 pin 5 (JP1): shunt on 1-2 (default) = regulated -12 V from PS1 and U2, up to 100 mA;\nshunt on 2-3 = PicoPSU pin 14 (the v3.1 path, 0.05 A).\nPS1 runs from the switched +12V (PicoPSU pins 10-11), so -12 V follows PS_ON.\nR2 holds PS1 above its 10 % minimum load (13 mA).\nU2 is an SMD part (SOT-89); every other part is through-hole."
+	(text "-12 V for TB2 pin 5 (JP1): shunt on 1-2 (default) = regulated -12 V from PS1 and U2, 50 mA (100 mA after a bench check);\nshunt on 2-3 = PicoPSU pin 14 (the v3.1 path, 0.05 A).\nPS1 runs from the switched +12V (PicoPSU pins 10-11), so -12 V follows PS_ON.\nR2 holds PS1 above its 10 % minimum load (13 mA).\nU2 is an SMD part (SOT-89); every other part is through-hole."
 		(exclude_from_sim no)
 		(at 159.004 85.09 0)
 		(effects
