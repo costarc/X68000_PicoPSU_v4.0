@@ -11,7 +11,7 @@
 		(title "X68000 PicoPSU v4.0")
 		(date "2026-12-23")
 		(rev "4.0")
-		(company "https://github.com/costarc/X68K_Pico_PSU_v2")
+		(company "https://github.com/costarc/X68000_PicoPSU_v4.0")
 		(comment 1 "Based on X68K_Pico_PSU_v3.1 by FluffyRedLobster, mattsoft, cyo-the-vile")
 		(comment 2 "Modified from v3.1: schematic added (v3.1 had none), QR code removed, U1/R1/J1/J2 references, fork URL and credits on silkscreen")
 		(comment 3 "Licence: GPL-3.0")
@@ -6964,7 +6964,7 @@
 			)
 		)
 	)
-	(gr_text "https://github.com/costarc/X68K_Pico_PSU_v2"
+	(gr_text "https://github.com/costarc/X68000_PicoPSU_v4.0"
 		(at 99.85 80.5 0)
 		(layer "F.SilkS")
 		(uuid "6c2cd770-6d57-5a17-85ae-1068ee73a3a2")

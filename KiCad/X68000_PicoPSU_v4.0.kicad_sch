@@ -8,7 +8,7 @@
 		(title "X68000 PicoPSU v4.0")
 		(date "2026-12-23")
 		(rev "4.0")
-		(company "https://github.com/costarc/X68K_Pico_PSU_v2")
+		(company "https://github.com/costarc/X68000_PicoPSU_v4.0")
 		(comment 1 "Based on X68K_Pico_PSU_v3.1 by FluffyRedLobster, mattsoft, cyo-the-vile")
 		(comment 2 "Modified from v3.1: schematic added, board v4.0, QR removed.")
 		(comment 3 "Licence: GPL-3.0")
@@ -4508,7 +4508,7 @@
 		)
 		(uuid "75adb191-c7ce-5257-aa93-bd4c63891d8b")
 	)
-	(text "Fork: https://github.com/costarc/X68K_Pico_PSU_v2 - Licence: GPL-3.0"
+	(text "Fork: https://github.com/costarc/X68000_PicoPSU_v4.0 - Licence: GPL-3.0"
 		(exclude_from_sim no)
 		(at 35 244 0)
 		(effects
