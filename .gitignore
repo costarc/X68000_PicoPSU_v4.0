@@ -1,0 +1,8 @@
+# KiCad local state and caches (not part of the design)
+*.kicad_prl
+fp-info-cache
+*-backups/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck

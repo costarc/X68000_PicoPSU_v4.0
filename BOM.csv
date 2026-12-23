@@ -1,10 +1,14 @@
-Manufacturer Part Number,Manufacturer,Digi-Key Part Number,Packaging,Quantity,Unit Price,Description,
-EPP-120S-12,Bel Power Solutions,1866-EPP-120S-12-ND,Box,1,23.46,AC/DC CONVERTER 12V 114W,
-CF14JT4K70,Stackpole Electronics Inc.,CF14JT4K70CT-ND,Cut Tape (CT),1,0.1,RES 4.7K OHM 1/4W 5% AXIAL,
-SN74HC04N,Texas Instruments,296-1566-5-ND,Tube,1,0.49,IC INVERTER 6CH 6-INP 14DIP,<- Only one of these three required
-SN74LS04N,Texas Instruments,296-1629-5-ND,Tube,1,0.67,IC INVERTER 6CH 1-INP 14DIP,<- Only one of these three required
-SN74HCT04N,Texas Instruments,296-1605-5-ND,Tube,1,0.5,IC INVERTER 6CH 1-INP 14DIP,<- Only one of these three required
-110-43-314-41-001000,Mill-Max Manufacturing Corp.,ED90033-ND,Tube,1,1.63,CONN IC DIP SOCKET 14POS GOLD,
-1935213,Phoenix Contact,277-1582-ND,Bulk,2,1.4,TERM BLK 7POS SIDE ENTRY 5MM PCB,
-39281243,"Molex, LLC",WM3811-ND,Bulk,1,1.7,CONN HEADER VERT 24POS 4.2MM,
-22232031,"Molex, LLC",WM4201-ND,Bulk,1,0.18,CONN HEADER VERT 3POS 2.54MM,
+Item,Manufacturer Part Number,Manufacturer,Digi-Key Part Number,Packaging,Quantity,Description,Notes
+1,EPP-120S-12,MEAN WELL,1866-EPP-120S-12-ND,Box,1,"AC/DC converter 12 V, 114 W (9.5 A)","One of the four modules in the README. AC input JST B3P-VH (VHR-3N), DC output JST B4P-VH (VHR-4N); input fuse T3.15A/250 V on the module"
+2,CF14JT4K70,Stackpole Electronics Inc.,CF14JT4K70CT-ND,Cut Tape (CT),1,"Resistor 4.7 kOhm, 1/4 W, 5%, axial",Pull-up from PwrOn to +5VSB
+3,SN74HC04N,Texas Instruments,296-1566-5-ND,Tube,1,"IC inverter, 6 channel, 14-DIP",Only one of the three inverter lines is required. Modern low-power part; logic levels differ from LS (works in practice)
+4,SN74LS04N,Texas Instruments,296-1629-5-ND,Tube,1,"IC inverter, 6 channel, 14-DIP",Only one of the three inverter lines is required. Original circuit design; deprecated and more power hungry
+5,SN74HCT04N,Texas Instruments,296-1605-5-ND,Tube,1,"IC inverter, 6 channel, 14-DIP",Only one of the three inverter lines is required. Recommended choice: keeps TTL logic levels
+6,110-43-314-41-001000,Mill-Max Manufacturing Corp.,ED90033-ND,Tube,1,"IC socket, DIP, 14 position, gold",Socket for the inverter
+7,1935213,Phoenix Contact,277-1582-ND,Bulk,2,"Terminal block, 7 position, 5.00 mm, side entry","TB1 (+12V x3, +5V x4) and TB2 (GND x4, -12V, +5V SB, PwrOn)"
+8,39281243,"Molex, LLC",WM3811-ND,Bulk,1,"Header, vertical, 24 position, 4.2 mm (Mini-Fit Jr)",PicoPSU 24-pin ATX header; a 20-pin PicoPSU plug also fits the first ten columns
+9,22232031,"Molex, LLC",WM4201-ND,Bulk,1,"Header, vertical, 3 position, 2.54 mm (KK 254)","Fan header, 3-pin (pin 1 GND, pin 2 +12 V, pin 3 tach not connected)"
+10,VHR-3N,JST Sales America Inc.,455-1184-ND,Bulk,1,"Housing, 3 position, 3.96 mm (VH)","Mates EPP-120S-12 AC input CN1 (pin 1 AC/L, pin 2 no pin, pin 3 AC/N); terminals item 12"
+11,VHR-4N,JST Sales America Inc.,455-1185-ND,Bulk,1,"Housing, 4 position, 3.96 mm (VH)","Mates EPP-120S-12 DC output CN100 (pins 1-2 -V, pins 3-4 +V); terminals item 12"
+12,SVH-21T-P1.1,JST Sales America Inc.,455-1133-1-ND,Cut Tape (CT),10,"Crimp socket contact, 18-22 AWG, tin (VH)",2 for CN1 + 4 for CN100; order spares (cut tape). Digi-Key reel number 455-1133TR-ND
+13,22232021,"Molex, LLC",900-0022232021-ND,Bulk,1,"Header, vertical, 2 position, 2.54 mm (KK 254)","Optional: stock 2-pin fan (pin 1 GND, pin 2 +12 V). Fit either item 9 or item 13, not both"

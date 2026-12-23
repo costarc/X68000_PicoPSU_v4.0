@@ -226,7 +226,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "X6800 PicoPSU v2.kicad_pcb_24pinATX.kicad_pro",
+    "filename": "X6800_PicoPSU_v3.1.kicad_pro",
     "version": 1
   },
   "net_settings": {
@@ -260,8 +260,8 @@
     "last_paths": {
       "gencad": "",
       "idf": "",
-      "netlist": "../../../../../../Program Files/KiCad/8.0/",
-      "plot": "../Gerber_24pin/",
+      "netlist": "",
+      "plot": "../Gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
