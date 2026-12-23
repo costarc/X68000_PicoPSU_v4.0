@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "X68000_PicoPSU") (type "KiCad") (uri "${KIPRJMOD}/X68000_PicoPSU.kicad_sym") (options "") (descr "Project symbols: MORNSUN B1215S-2WR3 DC-DC converter"))
+)

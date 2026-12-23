@@ -1,6 +1,6 @@
 # X68K_Pico_PSU_v4.0
 
-Sharp X68000 PicoPSU power adapter, version 4.0. Version 4.0 adds a schematic and redraws the PCB in KiCad 10 from the v3.1 circuit; the electrical design is the same.
+Sharp X68000 PicoPSU power adapter, version 4.0. Version 4.0 adds a schematic, redraws the PCB in KiCad 10 from the v3.1 circuit and adds an on-board regulated -12 V supply, selected by a jumper; the rest of the electrical design is the same as v3.1.
 
 The project builds on the original X68K_EZ_Pico_PSU and moves the AC/DC converter inside the original X68000 power supply case. For several years this board has revived a lot of dead X68000 computers.
 
@@ -12,16 +12,17 @@ The circuit is v3.1: 24-pin ATX connector (v3 had 20-pin), 3-pin fan header (v3 
 
 | Path | Content |
 | --- | --- |
-| `BOM.csv` | Parts list (13 items: 3 inverter alternatives, order one; 2 fan-header alternatives, fit one) |
-| `KiCad/X68000_PicoPSU_v4.0.kicad_sch` | KiCad 10 schematic (the v3.1 circuit, redrawn) |
+| `BOM.csv` | Parts list (22 items: 3 inverter alternatives, order one; 2 fan-header alternatives, fit one; items 14-22 are the -12 V supply) |
+| `KiCad/X68000_PicoPSU_v4.0.kicad_sch` | KiCad 10 schematic (the v3.1 circuit, redrawn, plus the -12 V supply) |
 | `KiCad/X68000_PicoPSU_v4.0.kicad_pcb` | KiCad 10 board file |
 | `KiCad/X68000_PicoPSU_v4.0.kicad_pro` | KiCad 10 project file |
-| `KiCad/fp-lib-table`, `KiCad/X68000_PicoPSU.pretty/` | Project footprints: terminal block and X68000 logo |
+| `KiCad/fp-lib-table`, `KiCad/X68000_PicoPSU.pretty/` | Project footprints: terminal block, X68000 logo, MORNSUN B_S-2WR3 SIP converter |
+| `KiCad/sym-lib-table`, `KiCad/X68000_PicoPSU.kicad_sym` | Project symbol: MORNSUN B1215S-2WR3 |
 | `Gerber/X68000_PicoPSU_v4.0_Gerbers.zip` | Fabrication files: 8 files (see "Board and fabrication") |
 | `X68K_AC_Cable_Strain_Relief.stl` | 3D-printable strain relief for the AC cable |
 | `Images/` | Wiring diagrams: `Original X68000.gif`, `Pro.gif`, `ACE.gif`, `Expert.gif`, `FDD.gif`, `HDD.gif`, `SUB.gif` |
 
-The schematic `KiCad/X68000_PicoPSU_v4.0.kicad_sch` shows the circuit and matches the board (ERC and DRC schematic parity are clean). References: `J1` (24-pin ATX header), `J2` (fan), `U1` (74HCT04 inverter), `R1` (4.7 kOhm pull-up), `TB1`, `TB2`, `H1`-`H8` (mounting holes), `LOGO1` (X68000 logo on the PCB silkscreen). Unused pins are marked unconnected: PicoPSU pins 1, 2, 8, 12, 13, 20; inverter outputs 2Y-6Y (pins 4, 6, 8, 10, 12); fan pin 3 (tach). The QR code of v3.1 is removed.
+The schematic `KiCad/X68000_PicoPSU_v4.0.kicad_sch` shows the circuit and matches the board (ERC and DRC schematic parity are clean). References: `J1` (24-pin ATX header), `J2` (fan), `U1` (74HCT04 inverter), `R1` (4.7 kOhm pull-up), `TB1`, `TB2`, `H1`-`H8` (mounting holes), `LOGO1` (X68000 logo on the PCB silkscreen); for the -12 V supply `PS1` (B1215S-2WR3 converter), `U2` (79L12 regulator), `C1`-`C4`, `R2` (minimum load) and `JP1` (-12 V source jumper). Unused pins are marked unconnected: PicoPSU pins 1, 2, 8, 12, 13, 20; inverter outputs 2Y-6Y (pins 4, 6, 8, 10, 12); fan pin 3 (tach). The QR code of v3.1 is removed.
 
 ## Parts
 
@@ -31,18 +32,21 @@ Read `BOM.csv`. It has no prices; check the distributor. Things the BOM does not
 - **Fan header:** fit either the 3-pin `22232031` (item 9, for a modern 3-pin fan; pin 1 GND, pin 2 +12 V, pin 3 tach not connected) or the optional 2-pin `22232021` (item 13, for the stock fan; pin 1 GND, pin 2 +12 V). Fit one only.
 - **AC/DC module connectors:** the BOM's module is the `EPP-120S-12`. Its AC input `CN1` is a JST `B3P-VH` header (pin 1 AC/L, pin 2 no pin, pin 3 AC/N); its DC output `CN100` is a JST `B4P-VH` header (pins 1-2 -V, pins 3-4 +V). The mating parts are JST `VHR-3N` (item 10) and `VHR-4N` (item 11) housings with `SVH-21T-P1.1` crimp terminals (item 12, 18-22 AWG). The module has no screw terminals and no ground post.
 - **Recommended AC/DC modules:** `VMS-100C-12`, `EPP-120S-12`, `RPS-120S-12`, `VMS-120C-12`. They fit the board on spacers per their data sheet and output enough power for an X68000. The BOM lists the `EPP-120S-12` (MEAN WELL, 12 V 9.5 A, 114 W convection), which covers the machine's maximum mains input of 99 W. If you use another module, check its input fuse and its output connector type.
+- **-12 V supply (items 14-22):** see "-12 V supply" below. Buy the B1215S-2WR3 from an authorised distributor: clones and look-alike modules exist, and an unregulated 2 W module of another make may have a different light-load voltage. U2 is the only SMD part (SOT-89).
 - **PicoPSU:** use an official mini-box unit from mini-itx. The design was based on the 80 W PicoPSU-80. The **PicoPSU-90 is recommended**. Many users also run the 120 W PicoPSU-120, but there are reports of soft-power trouble with it. The wide-input (WI) models are reported not to work. Clones are not recommended. See "Limits and measurements" below.
 
 ## Board and fabrication
 
-- **Board:** 2 copper layers, FR-4, 1.6 mm thick, **1 oz (35 um) copper**, all parts through-hole, no vias, no zones.
+- **Board:** 2 copper layers, FR-4, 1.6 mm thick, **1 oz (35 um) copper**, no vias, no zones. All parts are through-hole except `U2` (SOT-89, hand-soldered on the top side).
 - **Copper weight is part of the specification, not a free choice.** The +5VSB feed is one 0.8 mm track: about 2.0 A at 10 C rise with 1 oz copper (IPC-2221), which covers the PicoPSU's +5VSB 1.5 A maximum and 2 A peak; with 0.5 oz copper it would be about 1.2 A, below the rating. The +5 V cut (7.6 mm total) is about 12.6 A at 10 C rise with 1 oz copper. Tell the PCB manufacturer 1 oz copper.
-- **Fabrication files:** `Gerber/X68000_PicoPSU_v4.0_Gerbers.zip` contains the 8 files a board house needs: F_Cu, B_Cu, F_Mask, B_Mask, F_Silkscreen, Edge_Cuts, PTH drill and NPTH drill. There is no B_Silkscreen (the back has no silkscreen). Paste layers and drill maps are not included: the board has no SMD parts and these files are not used for manufacturing.
+- **Fabrication files:** `Gerber/X68000_PicoPSU_v4.0_Gerbers.zip` contains the 8 files a board house needs: F_Cu, B_Cu, F_Mask, B_Mask, F_Silkscreen, Edge_Cuts, PTH drill and NPTH drill. There is no B_Silkscreen (the back has no silkscreen). Paste layers and drill maps are not included: the one SMD part (`U2`) is hand-soldered, so no stencil is needed. Add F_Paste only if you order a stencil or assembly.
 - The Gerbers were made with KiCad 10.0.9 from the v4.0 board. If you change the board, plot new Gerbers in KiCad.
 
 ## Assembly
 
 **1. Fit the parts to the board** from `BOM.csv`, with one inverter (HCT recommended) in the 14-pin socket.
+
+Fit the shunt on `JP1`: pins 1-2 (`REG`, the default, marked on the silkscreen) for the on-board -12 V; pins 2-3 (`PICO`) for the PicoPSU's -12 V.
 
 **2. AC mains wiring and earth (PE) - safety critical**
 
@@ -79,12 +83,40 @@ The machine's power-on line (P.C, `PwrOn` at `TB2` pin 7, last pin) goes to inve
 
 ## Limits and measurements
 
-- **-12 V:** the board has no -12 V source. The -12V terminal (`TB2` pin 5) is wired directly to PicoPSU pin 14. Both the PicoPSU-90 and the PicoPSU-120 rate -12 V at **0.05 A maximum, 0.1 A peak** (mini-box data). The original Sharp supply is rated 500 mA. From the IC data sheets the XVI's -12 V loads (MC1488 line driver and two MC3403 op amps) draw about 24 mA typical and 37 mA maximum, before any current into a serial cable. Measure the machine's -12 V current with a serial device connected. If it exceeds 50 mA, no mini-box PicoPSU covers it: use a different -12 V source. This is the weakest point of PicoPSU-based builds.
+- **-12 V:** with `JP1` on 1-2 (default) the on-board supply gives up to 100 mA; see "-12 V supply". With `JP1` on 2-3 the -12V terminal (`TB2` pin 5) is wired to PicoPSU pin 14 as in v3.1, and these limits apply: both the PicoPSU-90 and the PicoPSU-120 rate -12 V at **0.05 A maximum, 0.1 A peak** (mini-box data). The original Sharp supply is rated 500 mA. From the IC data sheets the XVI's -12 V loads (MC1488 line driver and two MC3403 op amps) draw about 24 mA typical and 37 mA maximum, before any current into a serial cable. Measure the machine's -12 V current with a serial device connected. If it exceeds 50 mA, no mini-box PicoPSU covers it: use the on-board supply (`JP1` 1-2). If it exceeds 100 mA, neither covers it.
 - **+5 V:** PicoPSU-90: 6 A max, 7 A peak; PicoPSU-120: 6 A max, 8 A peak (combined 90 W and 120 W). The X68000 manual gives no +5 V current; the maximum mains input is 99 W (ACE-HD 55 W rated / 100 W max; Compact XVI 26 W / 56 W; original 44 W). Measure the +5 V current at full load. The PicoPSU-90 (90 W) sits at the machine's maximum input; the PicoPSU-120 has more power but has soft-power trouble reports.
-- **+12 V:** the machine draws up to 3 A. The PicoPSU-90 passes +12 V through (5 A max, 7 A peak; some listings give 6 A / 8 A); the PicoPSU-120 handles 7 A max, 10 A peak. The EPP-120S-12 output is 9.5 A. Within ratings.
+- **+12 V:** the machine draws up to 3 A. The PicoPSU-90 passes +12 V through (5 A max, 7 A peak; some listings give 6 A / 8 A); the PicoPSU-120 handles 7 A max, 10 A peak. The EPP-120S-12 output is 9.5 A. With the on-board -12 V supply the +12 V passthrough also feeds `PS1` (up to 0.21 A): see the budget under "-12 V supply". Within ratings.
 - **+5 VSB:** PicoPSU 1.5 A max, 2 A peak; board track rated about 2 A with 1 oz copper. Within rating.
 - **Fuse:** the board has **no fuse**. The EPP-120S-12 has an input fuse `FS1` T3.15A/250 V on the module (MEAN WELL data sheet), not replaceable from outside. Check the fuse of any other module. A user-replaceable fuse belongs in the mains live wire or in a mains fuse holder; there is no mains on the PCB.
 - **Other protection:** no reverse-polarity protection and no keying on the outputs; no inrush limiting on the board (the module has its own inrush and input fuse, and hiccup overload / current limit on its output). Isolation is per the module (4 kV AC input-output for the EPP-120S-12).
+
+## -12 V supply
+
+The PicoPSU's -12 V output is rated 0.05 A (see "Limits and measurements"). v4.0 adds an optional regulated -12 V supply on the board.
+
+**Circuit.** `PS1` is a MORNSUN B1215S-2WR3: an isolated, unregulated 2 W DC-DC converter, 12 V in, 15 V 133 mA out. Its input comes from the board's +12V net (PicoPSU pins 10-11), which the PicoPSU switches with PS_ON, so the supply is off and draws nothing in standby. Its `+Vo` (pin 6) is tied to GND, so its `0V` pin (pin 4) is about -15 V. `U2` (79L12, SOT-89) regulates that to -12 V. Capacitors follow the data sheets: `C1` 2.2 uF at the converter input and `C2` 1 uF at its output (MORNSUN table 1), `C3` 330 nF at the regulator input and `C4` 100 nF at its output (TI and ST 79L12 data sheets). `R2` (1.1 kOhm) is the converter's minimum load: the B1215S-2WR3 is specified from 13 mA (10 %) to 133 mA, and below that its output is not guaranteed.
+
+**Jumper `JP1`** connects `TB2` pin 5 (-12V) to the regulator output (pins 1-2, `REG`, the default) or to PicoPSU pin 14 (pins 2-3, `PICO`, the v3.1 path). Only one source drives -12V at a time; with the shunt on 2-3 the on-board supply still runs, unloaded except for `R2` and `U2`.
+
+**Current.** The 79L12 is rated 100 mA. The converter's 133 mA less `R2` (13.6 mA) and the regulator's bias (6.5 mA) leaves 113 mA, so the regulator is the limit: 100 mA, twice the PicoPSU's 50 mA and a fifth of the original Sharp supply's 500 mA rating.
+
+**Arithmetic** (MORNSUN B_S-2WR3 data sheet, figure 1 output-voltage tolerance curves for 15 V outputs, interpolated linearly between 10 % and 100 % load; TI MC79L00 and ST L79L data sheets):
+
+| Case | Converter load | Converter output min / typ / max | Margin over the 79L12 dropout (1.7 V, so 13.7 V) |
+| --- | --- | --- | --- |
+| -12 V at 100 mA | 100 + 13.6 + 6.5 = 120 mA (90 %) | 13.97 / 14.72 / 15.47 V | 0.27 / 1.02 / 1.77 V |
+| -12 V at 37 mA (estimated XVI maximum, no serial cable) | 57 mA (43 %) | 14.40 / 15.15 / 15.90 V | 0.70 / 1.45 / 2.20 V |
+| -12 V unloaded (`R2` and bias only) | 20 mA (15 %) | about 14.7 / 15.4 / 16.2 V | - |
+
+- **Headroom.** TI recommends an input of at least 14.5 V for the MC79L12. With a typical converter the input is 14.7-15.4 V at every load. A converter at the minimum tolerance corner gives 13.97 V at 100 mA: above the 1.7 V dropout by only 0.27 V and below TI's recommended 14.5 V, so the -12 V may fall short of its tolerance at full load with such a module. Line regulation adds 1.2 % per 1 % of input change: a +12 V rail 1 % low (11.88 V) lowers the 13.97 V case to 13.80 V. At the machine's estimated load the worst case is 14.40 V, 0.7 V above dropout. Measure -12 V at `TB2` pin 5 under load.
+- **Regulator dissipation at 100 mA:** (VI - 12 V) x 0.1 A + VI x 6.5 mA = 0.37 W with a typical converter (14.72 V) and 0.45 W at the maximum corner (15.47 V). ST gives 115 C/W junction-to-ambient for SOT-89, a rise of 42-52 C; with 50 C air in the case (assumed, not measured) the junction stays near 100 C, below the 125 C operating limit. At 37 mA it is about 0.21 W (25 C rise).
+- **Light-load output against the regulator's input limit:** the converter's highest specified output is +8 % at 10 % load, 16.2 V. The 79L12's absolute maximum input is 35 V (TI and ST) and TI's recommended maximum is 27 V. `R2` keeps the converter at 15 % load or more whenever it runs, inside its specified range.
+- **`R2`:** 13.6 mA at 15 V; 0.24 W at 16.2 V. The BOM part is rated 0.6 W.
+- **Capacitive load:** `C2` + `C3` = 1.33 uF, against the converter's 560 uF maximum capacitive load.
+
+**+12 V budget.** `PS1` draws 201 mA typical, 211 mA maximum at full load (data sheet, 12 V in) and 8 mA at no load; here it never runs below 20 mA output (about 0.3 W), so the input is between about 35 mA (estimated from the efficiency, not a data-sheet figure) and 211 mA. On the PicoPSU's +12 V passthrough: machine 3 A (maximum) + fan (0.3 A allowance; no fan current is documented) + `PS1` 0.21 A = 3.51 A, 70 % of the PicoPSU-90's 5 A (59 % of the 6 A some listings give) and 50 % of the PicoPSU-120's 7 A. On the AC/DC module, which also feeds the PicoPSU's +5 V converter: 3.51 A + about 2.8 A for +5 V at its 6 A maximum (30 W at an assumed 90 % efficiency) = about 6.3 A, against the EPP-120S-12's 9.5 A. **Copper drop:** the +12V feed to `PS1` is 55 mm of 1.5 mm track (1 oz: 0.33 mOhm/mm, 18 mOhm), 3.8 mV at 0.21 A; the extra drop it adds in the shared 3.8 mm +12V copper is under 1 mV.
+
+**Board.** `PS1` sits along the bottom edge below `J1` and `U1`, with `C2`, `C3` and `R2` in the right-hand lobe and `C1` at its input; `U2` and `C4` sit between `J1` and `U1`; `JP1` sits above `J1` next to `R1`. All parts clear the AC/DC module outline, its spacers, `HS1` and the mounting holes. Track widths: the -12V branch from `TB2` stays 3.8 mm up to `JP1` and narrows to 2.0 mm for its last 4.8 mm into pin 2 (the header pitch is 2.54 mm); `REG` is 3.8 mm from `C4` to `JP1` pin 1 and 1.2 mm for the 2.7 mm from `U2`'s 0.9 mm wide output pad to `C4`; `PICO` is 2.0 mm. The -12 V current is 0.1 A at most, so these widths have a large margin. `C3` is about 10 mm of track from `U2`.
 
 ## Changes in this fork
 
@@ -94,6 +126,7 @@ The machine's power-on line (P.C, `PwrOn` at `TB2` pin 7, last pin) goes to inve
 - **Board:** renamed and updated to `KiCad/X68000_PicoPSU_v4.0.kicad_pcb` (KiCad 10 format), linked to the new schematic. Copper, drill and outline are unchanged from v3.1 except one dangling stub track; board DRC is clean, including schematic parity (0 errors, 0 warnings, 0 unconnected).
 - **Silkscreen:** `QR1` and its QR code removed; `LOGO1` X68000 logo kept. Fork URL `https://github.com/costarc/X68K_Pico_PSU_v2` and credit line "Based on X68K_Pico_PSU_v3.1 by FluffyRedLobster, mattsoft, cyo-the-vile" added. `PicoPSU V3.1` text changed to `PicoPSU V4.0`. Fan `GND`/`12V` labels moved clear of the module outline; module outline trimmed around `H7`/`H8`.
 - **Gerbers:** regenerated with KiCad 10.0.9 as `Gerber/X68000_PicoPSU_v4.0_Gerbers.zip` (same 8 files, versioned names); old v3.1 KiCad files and Gerber zip removed from the working tree (they remain in git history).
+- **-12 V supply:** optional on-board regulated -12 V supply (`PS1` MORNSUN B1215S-2WR3, `U2` 79L12 in SOT-89, `C1`-`C4`, `R2`) fed from the switched +12V, with jumper `JP1` selecting it (default) or PicoPSU pin 14 for `TB2` pin 5. PicoPSU pin 14 is now net `-12V_PICO`; the old -12V track from `TB2` is cut to reach `JP1`. New project footprint (`Converter_DCDC_MORNSUN_B_S-2WR3_SIP`) and project symbol library. ERC 0; DRC 0 violations, 0 unconnected, 0 schematic parity issues. BOM items 14-22. See "-12 V supply".
 - **Project:** `KiCad/fp-lib-table` points to the project footprint library (`KiCad/X68000_PicoPSU.pretty/`) and the standard KiCad 10 libraries via `${KICAD10_FOOTPRINT_DIR}`. `.history/` added to `.gitignore`.
 
 ### v3.1 tidy-up (earlier in this fork)

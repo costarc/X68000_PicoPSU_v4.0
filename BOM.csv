@@ -12,3 +12,12 @@ Item,Manufacturer Part Number,Manufacturer,Digi-Key Part Number,Packaging,Quanti
 11,VHR-4N,JST Sales America Inc.,455-1185-ND,Bulk,1,"Housing, 4 position, 3.96 mm (VH)","Mates EPP-120S-12 DC output CN100 (pins 1-2 -V, pins 3-4 +V); terminals item 12"
 12,SVH-21T-P1.1,JST Sales America Inc.,455-1133-1-ND,Cut Tape (CT),10,"Crimp socket contact, 18-22 AWG, tin (VH)",2 for CN1 + 4 for CN100; order spares (cut tape). Digi-Key reel number 455-1133TR-ND
 13,22232021,"Molex, LLC",900-0022232021-ND,Bulk,1,"Header, vertical, 2 position, 2.54 mm (KK 254)","Optional: stock 2-pin fan (pin 1 GND, pin 2 +12 V). Fit either item 9 or item 13, not both"
+14,B1215S-2WR3,MORNSUN,2725-B1215S-2WR3-ND,Tube,1,"Isolated DC-DC converter, 2 W, 12 V in (10.8-13.2 V), 15 V 133 mA out, SIP","PS1, -12 V supply. +Vout is tied to GND so -Vout gives -15 V. Unregulated: needs at least 13 mA load (R2). Clones and look-alike parts with the same number exist; buy from an authorised distributor and check the pin-out (1 Vin, 2 GND, 4 0V, 6 +Vo)"
+15,L79L12ACUTR,STMicroelectronics,,Cut Tape (CT),1,"Linear regulator, -12 V, 100 mA, SOT-89",U2. The only SMD part on the board (hand-solder; no paste layer). Any 79L12 in SOT-89 with pin 1 GND / pin 2 VIN / pin 3 VOUT fits; check the pin-out of other makes
+16,C320C225K5R5TA,KEMET,,Bulk,1,"Capacitor 2.2 uF, 50 V, X7R, radial MLCC, 2.54 mm lead spacing","C1, PS1 input (MORNSUN: 2.2 uF / 25 V minimum). Any X7R radial MLCC of 25 V or more at 2.54 mm fits"
+17,C320C105K5R5TA,KEMET,,Bulk,1,"Capacitor 1 uF, 50 V, X7R, radial MLCC, 2.54 mm lead spacing","C2, PS1 output (MORNSUN: 1 uF / 25 V minimum; do not exceed 560 uF in total)"
+18,C320C334K5R5TA,KEMET,,Bulk,1,"Capacitor 330 nF, 50 V, X7R, radial MLCC, 2.54 mm lead spacing","C3, U2 input (79L12 data sheets: 0.33 uF)"
+19,C322C104K5R5TA,KEMET,,Bulk,1,"Capacitor 100 nF, 50 V, X7R, radial MLCC, 5.08 mm lead spacing","C4, U2 output (79L12 data sheets: 0.1 uF)"
+20,MBB0207 1.1 kOhm 1%,Vishay,,Bulk,1,"Resistor 1.1 kOhm, 0.6 W, 1%, metal film, axial (DIN0207), mounted vertically","R2, minimum load for PS1: 13.6 mA at 15 V, 0.24 W at 16.2 V. Any 0.5 W or higher DIN0207 resistor fits"
+21,PREC003SAAN-RC,Sullins Connector Solutions,S1012EC-03-ND,Bulk,1,"Header, vertical, 3 position, 2.54 mm","JP1, -12 V source select. Or cut 3 pins from a longer 2.54 mm header strip"
+22,QPC02SXGN-RC,Sullins Connector Solutions,,Bulk,1,"Shunt (jumper), 2 position, 2.54 mm","For JP1. Default position 1-2 (REG, on-board -12 V); 2-3 (PICO) is the v4.0 path to PicoPSU pin 14"
