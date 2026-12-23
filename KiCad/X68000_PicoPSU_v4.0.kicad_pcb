@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "X6800 PicoPSU v4.0")
+		(title "X68000 PicoPSU v4.0")
 		(date "2026-12-23")
 		(rev "4.0")
 		(company "https://github.com/costarc/X68K_Pico_PSU_v2")
@@ -158,7 +158,7 @@
 		)
 		(path "/2c45df49-eb89-59af-95c9-c4b95ca80449")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -530,7 +530,7 @@
 		)
 		(path "/256e3083-fdc8-5bdd-9122-a3073bbc897f")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -632,7 +632,7 @@
 		)
 		(path "/abbe9265-d880-587a-9473-d896467f5b09")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -734,7 +734,7 @@
 		)
 		(path "/a01ab169-3748-5224-bcd1-bf190458248b")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -768,7 +768,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "X6800_PicoPSU:X68000_Logo"
+	(footprint "X68000_PicoPSU:X68000_Logo"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bd0f900")
 		(at 220 120 90)
@@ -1050,7 +1050,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "X6800_PicoPSU:TerminalBlock_Phoenix_PT-1,5-7-5.0-H_1x07_P5.00mm_Matt"
+	(footprint "X68000_PicoPSU:TerminalBlock_Phoenix_PT-1,5-7-5.0-H_1x07_P5.00mm_Matt"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bd44f4b")
 		(at 147 62)
@@ -1119,7 +1119,7 @@
 		)
 		(path "/d2c1ff1a-675a-59d7-82ee-3da2e5cbd9ae")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1812,7 +1812,7 @@
 			)
 		)
 	)
-	(footprint "X6800_PicoPSU:TerminalBlock_Phoenix_PT-1,5-7-5.0-H_1x07_P5.00mm_Matt"
+	(footprint "X68000_PicoPSU:TerminalBlock_Phoenix_PT-1,5-7-5.0-H_1x07_P5.00mm_Matt"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bd44f4e")
 		(at 147 92)
@@ -1881,7 +1881,7 @@
 		)
 		(path "/e119c3e5-29fb-52a4-9fff-232d2a2d00a0")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2630,7 +2630,7 @@
 		)
 		(path "/d32b65e2-05b0-5c81-8802-6d82e9049763")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2731,7 +2731,7 @@
 		)
 		(path "/aaad07f3-d0a8-5d0f-88ef-14adfafa1909")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2832,7 +2832,7 @@
 		)
 		(path "/b250b0a5-76ab-5b34-8270-4d54d726d308")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3007,7 +3007,7 @@
 		)
 		(path "/f42b1324-adcf-5d83-a4d2-d98492a258e5")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3194,7 +3194,7 @@
 		)
 		(path "/28faac85-f4f0-5733-b664-040c8c966b05")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -4843,7 +4843,7 @@
 		)
 		(path "/9dc19317-53bf-5d73-865a-7a115a5b4ee4")
 		(sheetname "/")
-		(sheetfile "X6800_PicoPSU_v4.0.kicad_sch")
+		(sheetfile "X68000_PicoPSU_v4.0.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line

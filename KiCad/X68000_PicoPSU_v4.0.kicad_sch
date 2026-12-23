@@ -5,7 +5,7 @@
 	(uuid "975f3332-823e-512d-ba06-ae1dddea8d62")
 	(paper "A3")
 	(title_block
-		(title "X6800 PicoPSU v4.0")
+		(title "X68000 PicoPSU v4.0")
 		(date "2026-12-23")
 		(rev "4.0")
 		(company "https://github.com/costarc/X68K_Pico_PSU_v2")
@@ -3647,7 +3647,7 @@
 		)
 		(uuid "a3b46d5c-09bf-5593-8498-f512d96aa148")
 	)
-	(text "X6800 PicoPSU v4.0 - based on X68K_Pico_PSU_v3.1 by FluffyRedLobster, mattsoft, cyo-the-vile."
+	(text "X68000 PicoPSU v4.0 - based on X68K_Pico_PSU_v3.1 by FluffyRedLobster, mattsoft, cyo-the-vile."
 		(exclude_from_sim no)
 		(at 35 238 0)
 		(effects
@@ -3718,7 +3718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "X6800_PicoPSU:TerminalBlock_Phoenix_PT-1,5-7-5.0-H_1x07_P5.00mm_Matt"
+		(property "Footprint" "X68000_PicoPSU:TerminalBlock_Phoenix_PT-1,5-7-5.0-H_1x07_P5.00mm_Matt"
 			(at 48.26 60.96 0)
 			(effects
 				(font
@@ -3767,7 +3767,7 @@
 			(uuid "52ad03f3-f185-51cb-ac61-dbdc2f862b77")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "TB1")
 					(unit 1)
@@ -3823,7 +3823,7 @@
 			(uuid "54f084bf-b9e2-5257-ad31-88c164bb76cd")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR001")
 					(unit 1)
@@ -3879,7 +3879,7 @@
 			(uuid "1e49b24f-b401-5eda-943b-023602d3afbe")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR002")
 					(unit 1)
@@ -3935,7 +3935,7 @@
 			(uuid "db622cf0-75f6-5e82-9f34-20b13e538e51")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR003")
 					(unit 1)
@@ -3991,7 +3991,7 @@
 			(uuid "bf364e6b-e636-53bb-8620-8f30db925153")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR004")
 					(unit 1)
@@ -4047,7 +4047,7 @@
 			(uuid "5d7a91cb-8b37-51e1-a8c0-680cf7825171")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR005")
 					(unit 1)
@@ -4103,7 +4103,7 @@
 			(uuid "def9d7fe-12be-53a4-a12a-e280691e0b48")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR006")
 					(unit 1)
@@ -4159,7 +4159,7 @@
 			(uuid "c4bd5f4a-501a-58bf-bcb2-0954f102b99b")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR007")
 					(unit 1)
@@ -4194,7 +4194,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "X6800_PicoPSU:TerminalBlock_Phoenix_PT-1,5-7-5.0-H_1x07_P5.00mm_Matt"
+		(property "Footprint" "X68000_PicoPSU:TerminalBlock_Phoenix_PT-1,5-7-5.0-H_1x07_P5.00mm_Matt"
 			(at 48.26 120.65 0)
 			(effects
 				(font
@@ -4243,7 +4243,7 @@
 			(uuid "791636d9-2bf0-599a-867e-ef38c2943bf3")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "TB2")
 					(unit 1)
@@ -4299,7 +4299,7 @@
 			(uuid "18638c46-7ad2-5383-bd50-b954cb00295f")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR008")
 					(unit 1)
@@ -4355,7 +4355,7 @@
 			(uuid "bd14a2c6-0d8d-51a8-bb13-2f4f7221d68f")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR009")
 					(unit 1)
@@ -4411,7 +4411,7 @@
 			(uuid "b3772ea4-6566-518e-aede-2b3371e6b863")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR010")
 					(unit 1)
@@ -4467,7 +4467,7 @@
 			(uuid "f37deeb6-f91d-504a-baca-aa4da5c2a027")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR011")
 					(unit 1)
@@ -4523,7 +4523,7 @@
 			(uuid "8126d085-06bd-5ec8-959b-e7680e0044cc")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR012")
 					(unit 1)
@@ -4658,7 +4658,7 @@
 			(uuid "62bee14c-e3b0-50f6-8a31-8bd74f66bf16")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "J1")
 					(unit 1)
@@ -4714,7 +4714,7 @@
 			(uuid "82ba71dc-36bc-514e-bf36-7829d955f271")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR013")
 					(unit 1)
@@ -4770,7 +4770,7 @@
 			(uuid "ae0272f9-2b7c-599f-840f-7c0577b167dd")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR014")
 					(unit 1)
@@ -4826,7 +4826,7 @@
 			(uuid "d74ea438-a1f8-59ee-b047-4039b67744cd")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR015")
 					(unit 1)
@@ -4882,7 +4882,7 @@
 			(uuid "24497ea4-90a8-5095-809d-7adbe5fd463c")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR016")
 					(unit 1)
@@ -4938,7 +4938,7 @@
 			(uuid "9be441c4-85ca-519d-84c8-2ba5b7aa543f")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR017")
 					(unit 1)
@@ -4994,7 +4994,7 @@
 			(uuid "d43f80e2-3832-539f-ba18-fe895ee57fa9")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR018")
 					(unit 1)
@@ -5050,7 +5050,7 @@
 			(uuid "91fb6725-b6c2-5b44-a376-28732c33e386")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR019")
 					(unit 1)
@@ -5106,7 +5106,7 @@
 			(uuid "cf99b52f-3c5d-57ce-ba81-499b642959d3")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR020")
 					(unit 1)
@@ -5162,7 +5162,7 @@
 			(uuid "f3982a1c-be76-5299-aa8c-11ac1f66fbcf")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR021")
 					(unit 1)
@@ -5218,7 +5218,7 @@
 			(uuid "9f4dfbd1-a615-514e-9fb3-ea64f1c22412")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR022")
 					(unit 1)
@@ -5274,7 +5274,7 @@
 			(uuid "847dbd6c-0e71-5406-987f-8cc5870ffee0")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR023")
 					(unit 1)
@@ -5330,7 +5330,7 @@
 			(uuid "7e90eb11-c58d-5016-9a65-3c44d2163ba2")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR024")
 					(unit 1)
@@ -5386,7 +5386,7 @@
 			(uuid "b55b7f38-9bcb-5943-b720-72f479ffb1cd")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR025")
 					(unit 1)
@@ -5442,7 +5442,7 @@
 			(uuid "98833e47-443b-555b-9590-e4fb5f18018b")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR026")
 					(unit 1)
@@ -5498,7 +5498,7 @@
 			(uuid "95f3fd28-633c-5745-bb49-591ab663f37d")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR027")
 					(unit 1)
@@ -5554,7 +5554,7 @@
 			(uuid "f357af36-f771-5c63-a4fc-69b206826889")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR028")
 					(unit 1)
@@ -5626,7 +5626,7 @@
 			(uuid "2ccd90a4-de16-59d2-9211-29a605299639")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "J2")
 					(unit 1)
@@ -5682,7 +5682,7 @@
 			(uuid "24d9503e-6bc7-5c2f-9e99-a55336f310d6")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR029")
 					(unit 1)
@@ -5738,7 +5738,7 @@
 			(uuid "ac71b558-16be-599c-bc61-5e94e24a3f38")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR030")
 					(unit 1)
@@ -5807,7 +5807,7 @@
 			(uuid "6a600aa8-74fc-5285-be44-d658b07b251e")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "R1")
 					(unit 1)
@@ -5874,7 +5874,7 @@
 			(uuid "6bcf70be-db89-515d-aba3-7ecc285dc96e")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "U1")
 					(unit 1)
@@ -5941,7 +5941,7 @@
 			(uuid "22df2b87-9dc5-5010-88b0-bc7beb4b739a")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "U1")
 					(unit 2)
@@ -5997,7 +5997,7 @@
 			(uuid "3496cde5-2a5a-519a-9a4b-18d7730c0023")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR031")
 					(unit 1)
@@ -6064,7 +6064,7 @@
 			(uuid "b0dc1ffa-03ac-5058-bfd7-b8315e2d1cc6")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "U1")
 					(unit 3)
@@ -6120,7 +6120,7 @@
 			(uuid "b5c7825d-2ec9-5900-a409-c1ac070d5f6c")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR032")
 					(unit 1)
@@ -6187,7 +6187,7 @@
 			(uuid "8c21e544-481f-5bb8-955c-829dbf654526")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "U1")
 					(unit 4)
@@ -6243,7 +6243,7 @@
 			(uuid "2f46a36e-addb-5e4d-b7f2-064ec9edd3d2")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR033")
 					(unit 1)
@@ -6310,7 +6310,7 @@
 			(uuid "2b43b25a-eef8-5511-80f4-17d144d0cbac")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "U1")
 					(unit 5)
@@ -6366,7 +6366,7 @@
 			(uuid "9732cc1b-fbcd-56cf-b6c7-8479a8a8fe89")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR034")
 					(unit 1)
@@ -6433,7 +6433,7 @@
 			(uuid "7221bfc3-c8c4-55c1-aa06-cc06226cd518")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "U1")
 					(unit 6)
@@ -6489,7 +6489,7 @@
 			(uuid "a8d4c026-7713-5eee-a74e-24aca55580f1")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR035")
 					(unit 1)
@@ -6558,7 +6558,7 @@
 			(uuid "0e76c2e8-0d4b-5d87-a5ca-63b68e933ab4")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "U1")
 					(unit 7)
@@ -6614,7 +6614,7 @@
 			(uuid "9c44acf0-7f1c-5ae7-854d-b8c59c3c475a")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR036")
 					(unit 1)
@@ -6680,7 +6680,7 @@
 			(uuid "c552391b-4dbc-5662-adb1-c5ccebab0914")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "H7")
 					(unit 1)
@@ -6736,7 +6736,7 @@
 			(uuid "67b40a04-bcbe-581e-9cd4-f3443e9c0ae7")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR037")
 					(unit 1)
@@ -6802,7 +6802,7 @@
 			(uuid "76e08b79-10c3-52af-996f-4c98e8cdaacb")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "H8")
 					(unit 1)
@@ -6858,7 +6858,7 @@
 			(uuid "a485de7c-d9cb-56a6-b488-3cb4a95bd011")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#PWR038")
 					(unit 1)
@@ -6919,7 +6919,7 @@
 			)
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "H1")
 					(unit 1)
@@ -6980,7 +6980,7 @@
 			)
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "H2")
 					(unit 1)
@@ -7041,7 +7041,7 @@
 			)
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "H3")
 					(unit 1)
@@ -7102,7 +7102,7 @@
 			)
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "H4")
 					(unit 1)
@@ -7163,7 +7163,7 @@
 			)
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "H5")
 					(unit 1)
@@ -7224,7 +7224,7 @@
 			)
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "H6")
 					(unit 1)
@@ -7281,7 +7281,7 @@
 			(uuid "2edf1bf5-8376-5f64-8a71-adfab2537315")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#FLG01")
 					(unit 1)
@@ -7338,7 +7338,7 @@
 			(uuid "0dc9c966-1f7b-50da-b039-95291e7de2df")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#FLG02")
 					(unit 1)
@@ -7395,7 +7395,7 @@
 			(uuid "4bdce011-4d4d-55dc-951c-e8dcc15be706")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#FLG03")
 					(unit 1)
@@ -7452,7 +7452,7 @@
 			(uuid "3cd1686a-1877-5dd7-9156-93bc3600298f")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#FLG04")
 					(unit 1)
@@ -7509,7 +7509,7 @@
 			(uuid "334021cb-112f-564b-9998-32f5c643b311")
 		)
 		(instances
-			(project "X6800_PicoPSU_v4.0"
+			(project "X68000_PicoPSU_v4.0"
 				(path "/975f3332-823e-512d-ba06-ae1dddea8d62"
 					(reference "#FLG05")
 					(unit 1)

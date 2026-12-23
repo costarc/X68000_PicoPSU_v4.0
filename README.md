@@ -13,15 +13,15 @@ The circuit is v3.1: 24-pin ATX connector (v3 had 20-pin), 3-pin fan header (v3 
 | Path | Content |
 | --- | --- |
 | `BOM.csv` | Parts list (13 items: 3 inverter alternatives, order one; 2 fan-header alternatives, fit one) |
-| `KiCad/X6800_PicoPSU_v4.0.kicad_sch` | KiCad 10 schematic (the v3.1 circuit, redrawn) |
-| `KiCad/X6800_PicoPSU_v4.0.kicad_pcb` | KiCad 10 board file |
-| `KiCad/X6800_PicoPSU_v4.0.kicad_pro` | KiCad 10 project file |
-| `KiCad/fp-lib-table`, `KiCad/X6800_PicoPSU.pretty/` | Project footprints: terminal block and X68000 logo |
-| `Gerber/X6800_PicoPSU_v4.0_Gerbers.zip` | Fabrication files: 8 files (see "Board and fabrication") |
+| `KiCad/X68000_PicoPSU_v4.0.kicad_sch` | KiCad 10 schematic (the v3.1 circuit, redrawn) |
+| `KiCad/X68000_PicoPSU_v4.0.kicad_pcb` | KiCad 10 board file |
+| `KiCad/X68000_PicoPSU_v4.0.kicad_pro` | KiCad 10 project file |
+| `KiCad/fp-lib-table`, `KiCad/X68000_PicoPSU.pretty/` | Project footprints: terminal block and X68000 logo |
+| `Gerber/X68000_PicoPSU_v4.0_Gerbers.zip` | Fabrication files: 8 files (see "Board and fabrication") |
 | `X68K_AC_Cable_Strain_Relief.stl` | 3D-printable strain relief for the AC cable |
 | `Images/` | Wiring diagrams: `Original X68000.gif`, `Pro.gif`, `ACE.gif`, `Expert.gif`, `FDD.gif`, `HDD.gif`, `SUB.gif` |
 
-The schematic `KiCad/X6800_PicoPSU_v4.0.kicad_sch` shows the circuit and matches the board (ERC and DRC schematic parity are clean). References: `J1` (24-pin ATX header), `J2` (fan), `U1` (74HCT04 inverter), `R1` (4.7 kOhm pull-up), `TB1`, `TB2`, `H1`-`H8` (mounting holes), `LOGO1` (X68000 logo on the PCB silkscreen). Unused pins are marked unconnected: PicoPSU pins 1, 2, 8, 12, 13, 20; inverter outputs 2Y-6Y (pins 4, 6, 8, 10, 12); fan pin 3 (tach). The QR code of v3.1 is removed.
+The schematic `KiCad/X68000_PicoPSU_v4.0.kicad_sch` shows the circuit and matches the board (ERC and DRC schematic parity are clean). References: `J1` (24-pin ATX header), `J2` (fan), `U1` (74HCT04 inverter), `R1` (4.7 kOhm pull-up), `TB1`, `TB2`, `H1`-`H8` (mounting holes), `LOGO1` (X68000 logo on the PCB silkscreen). Unused pins are marked unconnected: PicoPSU pins 1, 2, 8, 12, 13, 20; inverter outputs 2Y-6Y (pins 4, 6, 8, 10, 12); fan pin 3 (tach). The QR code of v3.1 is removed.
 
 ## Parts
 
@@ -37,7 +37,7 @@ Read `BOM.csv`. It has no prices; check the distributor. Things the BOM does not
 
 - **Board:** 2 copper layers, FR-4, 1.6 mm thick, **1 oz (35 um) copper**, all parts through-hole, no vias, no zones.
 - **Copper weight is part of the specification, not a free choice.** The +5VSB feed is one 0.8 mm track: about 2.0 A at 10 C rise with 1 oz copper (IPC-2221), which covers the PicoPSU's +5VSB 1.5 A maximum and 2 A peak; with 0.5 oz copper it would be about 1.2 A, below the rating. The +5 V cut (7.6 mm total) is about 12.6 A at 10 C rise with 1 oz copper. Tell the PCB manufacturer 1 oz copper.
-- **Fabrication files:** `Gerber/X6800_PicoPSU_v4.0_Gerbers.zip` contains the 8 files a board house needs: F_Cu, B_Cu, F_Mask, B_Mask, F_Silkscreen, Edge_Cuts, PTH drill and NPTH drill. There is no B_Silkscreen (the back has no silkscreen). Paste layers and drill maps are not included: the board has no SMD parts and these files are not used for manufacturing.
+- **Fabrication files:** `Gerber/X68000_PicoPSU_v4.0_Gerbers.zip` contains the 8 files a board house needs: F_Cu, B_Cu, F_Mask, B_Mask, F_Silkscreen, Edge_Cuts, PTH drill and NPTH drill. There is no B_Silkscreen (the back has no silkscreen). Paste layers and drill maps are not included: the board has no SMD parts and these files are not used for manufacturing.
 - The Gerbers were made with KiCad 10.0.9 from the v4.0 board. If you change the board, plot new Gerbers in KiCad.
 
 ## Assembly
@@ -90,11 +90,11 @@ The machine's power-on line (P.C, `PwrOn` at `TB2` pin 7, last pin) goes to inve
 
 ### v4.0 (23 December 2026)
 
-- **Schematic:** new `KiCad/X6800_PicoPSU_v4.0.kicad_sch`, drawn in KiCad 10, with the same circuit as v3.1. References standardised: `J1` (PicoPSU), `J2` (Fan), `U1` (74xx04), `R1` (4.7K); `TB1`, `TB2`, `H1`-`H8`, `LOGO1` unchanged. Power symbols and labels added; PWR_FLAGs for ERC; U1 shown as 74HCT04 (SN74HC04N and SN74LS04N fit the same socket).
-- **Board:** renamed and updated to `KiCad/X6800_PicoPSU_v4.0.kicad_pcb` (KiCad 10 format), linked to the new schematic. Copper, drill and outline are unchanged from v3.1 except one dangling stub track; board DRC is clean, including schematic parity (0 errors, 0 warnings, 0 unconnected).
+- **Schematic:** new `KiCad/X68000_PicoPSU_v4.0.kicad_sch`, drawn in KiCad 10, with the same circuit as v3.1. References standardised: `J1` (PicoPSU), `J2` (Fan), `U1` (74xx04), `R1` (4.7K); `TB1`, `TB2`, `H1`-`H8`, `LOGO1` unchanged. Power symbols and labels added; PWR_FLAGs for ERC; U1 shown as 74HCT04 (SN74HC04N and SN74LS04N fit the same socket).
+- **Board:** renamed and updated to `KiCad/X68000_PicoPSU_v4.0.kicad_pcb` (KiCad 10 format), linked to the new schematic. Copper, drill and outline are unchanged from v3.1 except one dangling stub track; board DRC is clean, including schematic parity (0 errors, 0 warnings, 0 unconnected).
 - **Silkscreen:** `QR1` and its QR code removed; `LOGO1` X68000 logo kept. Fork URL `https://github.com/costarc/X68K_Pico_PSU_v2` and credit line "Based on X68K_Pico_PSU_v3.1 by FluffyRedLobster, mattsoft, cyo-the-vile" added. `PicoPSU V3.1` text changed to `PicoPSU V4.0`. Fan `GND`/`12V` labels moved clear of the module outline; module outline trimmed around `H7`/`H8`.
-- **Gerbers:** regenerated with KiCad 10.0.9 as `Gerber/X6800_PicoPSU_v4.0_Gerbers.zip` (same 8 files, versioned names); old v3.1 KiCad files and Gerber zip removed from the working tree (they remain in git history).
-- **Project:** `KiCad/fp-lib-table` points to the project footprint library (`KiCad/X6800_PicoPSU.pretty/`) and the standard KiCad 10 libraries via `${KICAD10_FOOTPRINT_DIR}`. `.history/` added to `.gitignore`.
+- **Gerbers:** regenerated with KiCad 10.0.9 as `Gerber/X68000_PicoPSU_v4.0_Gerbers.zip` (same 8 files, versioned names); old v3.1 KiCad files and Gerber zip removed from the working tree (they remain in git history).
+- **Project:** `KiCad/fp-lib-table` points to the project footprint library (`KiCad/X68000_PicoPSU.pretty/`) and the standard KiCad 10 libraries via `${KICAD10_FOOTPRINT_DIR}`. `.history/` added to `.gitignore`.
 
 ### v3.1 tidy-up (earlier in this fork)
 

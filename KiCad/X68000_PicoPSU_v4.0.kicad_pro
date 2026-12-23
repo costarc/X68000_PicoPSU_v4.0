@@ -499,7 +499,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "X6800_PicoPSU_v4.0.kicad_pro",
+    "filename": "X68000_PicoPSU_v4.0.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -670,8 +670,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "X6800_PicoPSU_v4.0.kicad_sch",
-        "name": "X6800_PicoPSU_v4.0",
+        "filename": "X68000_PicoPSU_v4.0.kicad_sch",
+        "name": "X68000_PicoPSU_v4.0",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
